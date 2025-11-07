@@ -1,0 +1,16 @@
+[Please follow the instructions step by step and do not move to the next step until the previous step is completed]
+
+We are lunching a new supermarket. :D
+
+To do so, we need to add new produits.
+
+
+// Step 1
+
+First Product added is Apple, because everyone likes Apples :)
+Apple: 
+ - Price of an Apple is 50 (No unit is required)
+ - Quantity of Apple is 50
+
+Once we are out of Apples we should notify out customers :  No more Apple are available!!!
+---> Make sure that all the step1.cs tests are green
